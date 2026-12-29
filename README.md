@@ -6,6 +6,10 @@ On claude.ai and in Cowork, connect the HasData connector. That is OAuth. Do not
 
 The [HasData CLI](https://github.com/HasData/hasdata-cli) is an optional fallback for Claude Code, and only when that binary is already installed.
 
+HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-claude-plugin&utm_content=readme-link) under one key. The skills show your agent how to use the HasData connector to call these APIs.
+
+[Create a HasData account](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-claude-plugin&utm_content=readme-link) · [MCP server documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-claude-plugin&utm_content=readme-link)
+
 ## Features
 
 - **Search** — full Google results, fast organic results, Google AI Mode, and the AI Overview box as a separate step. Also News, Trends, Images, short videos, Shopping, Bing, and DuckDuckGo
